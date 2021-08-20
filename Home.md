@@ -1,4 +1,4 @@
-※このWikiは[この](https://kenton116.github.io/WebWorldTraveler/)ページと同じ内容です
+※このWikiは[この](https://kenton116.github.io/WebWorldTraveler/)ページと同じ内容です。
 
 # [WebWorldTraveler](https://kenton116.github.io/WebWorldTraveler/wwt.html)
 ウェブで世界旅行
