@@ -16,4 +16,4 @@ Nextボタンで進めます。
 ツイートボタン（青いボタン）で旅の状況をみんなにシェアできます。
 
 # ご不明な点がある場合...
-[こちらをご確認して、kenton116に連絡してください](https://kenotn116.github.io#連絡先)
+[こちらをご確認して、kenton116に連絡してください](https://kenotn116.github.io/WebWorldTraveler#連絡先)
